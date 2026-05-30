@@ -15,7 +15,7 @@ import {
   ],
 })
 export class ExperienciaPage {
-  private videoId: string = ''; // TODO: Agregar ID del video
+  private videoId: string = 'jLO-Q3z6zOw';
 
   videoUrl: SafeResourceUrl | null = null;
 
